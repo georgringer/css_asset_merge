@@ -1,0 +1,26 @@
+{
+	"name": "georgringer/css-asset-merge",
+	"description": "Merges external CSS files collected by the AssetCollector into a few concatenated files to reduce the number of <link> tags.",
+	"license": [
+		"GPL-2.0-or-later"
+	],
+	"type": "typo3-cms-extension",
+	"autoload": {
+		"psr-4": {
+			"GeorgRinger\\CssAssetMerge\\": "Classes"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"GeorgRinger\\CssAssetMerge\\Tests\\": "Tests"
+		}
+	},
+	"require": {
+		"typo3/cms-core": "^14.0"
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "css_asset_merge"
+		}
+	}
+}

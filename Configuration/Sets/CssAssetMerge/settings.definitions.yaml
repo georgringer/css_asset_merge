@@ -1,0 +1,42 @@
+categories:
+    cssAssetMerge:
+        label: 'CSS Asset Merge'
+
+settings:
+    cssAssetMerge.enabled:
+        label: 'Enable CSS merging'
+        description: 'Merge external, local CSS files collected by the AssetCollector into fewer concatenated files.'
+        category: cssAssetMerge
+        type: bool
+        default: false
+
+    cssAssetMerge.minFiles:
+        label: 'Minimum files per merge group'
+        description: 'A run with fewer members than this is left untouched.'
+        category: cssAssetMerge
+        type: int
+        default: 2
+
+    cssAssetMerge.directoryFallback:
+        label: 'Auto-merge by directory'
+        description: 'Files not matched by an explicit group are grouped by their directory.'
+        category: cssAssetMerge
+        type: bool
+        default: true
+
+# The list settings "cssAssetMerge.groups" and "cssAssetMerge.exclude" are not
+# rendered in the settings editor. Define them per site in
+# config/sites/<identifier>/settings.yaml, for example:
+#
+# cssAssetMerge:
+#   groups:
+#     - name: critical
+#       priority: 100
+#       patterns:
+#         - '/_assets/*/assets/index.css'
+#         - '/_assets/*/assets/header.css'
+#     - name: theme
+#       patterns:
+#         - '/_assets/*/assets/*.css'
+#   exclude:
+#     - '*/skip.css'
